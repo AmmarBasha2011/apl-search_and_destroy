@@ -1,0 +1,20 @@
+{
+  "name": "search_and_destroy",
+  "package": "search-and-destroy",
+  "version": "1.0.0",
+  "title": "مكتبة search_and_destroy — مكتبة classes للغة APL للغة APL",
+  "description": "مكتبة classes للغة APL. كلمات عربية للغة APL تلف حزمة classes.",
+  "entry": "search_and_destroy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "search-and-destroy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "search_and_destroy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-search_and_destroy"
+}
