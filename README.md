@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة search_and_destroy للغة APL
 
 مكتبة classes للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `classes`.
